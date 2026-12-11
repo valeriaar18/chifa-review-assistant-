@@ -44,7 +44,7 @@ def get_gemini_client(api_key: str) -> genai.Client:
 def call_gemini(
     api_key: str,
     prompt: str,
-    model_name: str = "gemini-2.5-flash",
+    model_name: str = "gemini-3.5-flash",
     json_mode: bool = False,
 ) -> str:
     client = get_gemini_client(api_key)
